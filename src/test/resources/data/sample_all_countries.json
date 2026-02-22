@@ -1,0 +1,734 @@
+{
+  "name": "All Country Codes (Full Dataset)",
+  "description": "Complete dataset from GeoNames database. 121 ISO 3166-1 alpha-2 country codes.",
+  "encoding": "ASCII (2 bytes per code, 16 bits)",
+  "total": 121,
+  "entries": [
+    {
+      "index": 0,
+      "code": "AD",
+      "hex": "0x4144",
+      "name": "AD"
+    },
+    {
+      "index": 1,
+      "code": "AE",
+      "hex": "0x4145",
+      "name": "AE"
+    },
+    {
+      "index": 2,
+      "code": "AI",
+      "hex": "0x4149",
+      "name": "AI"
+    },
+    {
+      "index": 3,
+      "code": "AL",
+      "hex": "0x414C",
+      "name": "AL"
+    },
+    {
+      "index": 4,
+      "code": "AR",
+      "hex": "0x4152",
+      "name": "AR"
+    },
+    {
+      "index": 5,
+      "code": "AS",
+      "hex": "0x4153",
+      "name": "AS"
+    },
+    {
+      "index": 6,
+      "code": "AT",
+      "hex": "0x4154",
+      "name": "AT"
+    },
+    {
+      "index": 7,
+      "code": "AU",
+      "hex": "0x4155",
+      "name": "Australia"
+    },
+    {
+      "index": 8,
+      "code": "AX",
+      "hex": "0x4158",
+      "name": "AX"
+    },
+    {
+      "index": 9,
+      "code": "AZ",
+      "hex": "0x415A",
+      "name": "AZ"
+    },
+    {
+      "index": 10,
+      "code": "BD",
+      "hex": "0x4244",
+      "name": "BD"
+    },
+    {
+      "index": 11,
+      "code": "BE",
+      "hex": "0x4245",
+      "name": "Belgium"
+    },
+    {
+      "index": 12,
+      "code": "BG",
+      "hex": "0x4247",
+      "name": "BG"
+    },
+    {
+      "index": 13,
+      "code": "BM",
+      "hex": "0x424D",
+      "name": "BM"
+    },
+    {
+      "index": 14,
+      "code": "BR",
+      "hex": "0x4252",
+      "name": "Brazil"
+    },
+    {
+      "index": 15,
+      "code": "BY",
+      "hex": "0x4259",
+      "name": "BY"
+    },
+    {
+      "index": 16,
+      "code": "CA",
+      "hex": "0x4341",
+      "name": "Canada"
+    },
+    {
+      "index": 17,
+      "code": "CC",
+      "hex": "0x4343",
+      "name": "CC"
+    },
+    {
+      "index": 18,
+      "code": "CH",
+      "hex": "0x4348",
+      "name": "Switzerland"
+    },
+    {
+      "index": 19,
+      "code": "CL",
+      "hex": "0x434C",
+      "name": "CL"
+    },
+    {
+      "index": 20,
+      "code": "CN",
+      "hex": "0x434E",
+      "name": "CN"
+    },
+    {
+      "index": 21,
+      "code": "CO",
+      "hex": "0x434F",
+      "name": "CO"
+    },
+    {
+      "index": 22,
+      "code": "CR",
+      "hex": "0x4352",
+      "name": "CR"
+    },
+    {
+      "index": 23,
+      "code": "CX",
+      "hex": "0x4358",
+      "name": "CX"
+    },
+    {
+      "index": 24,
+      "code": "CY",
+      "hex": "0x4359",
+      "name": "CY"
+    },
+    {
+      "index": 25,
+      "code": "CZ",
+      "hex": "0x435A",
+      "name": "CZ"
+    },
+    {
+      "index": 26,
+      "code": "DE",
+      "hex": "0x4445",
+      "name": "Germany"
+    },
+    {
+      "index": 27,
+      "code": "DK",
+      "hex": "0x444B",
+      "name": "DK"
+    },
+    {
+      "index": 28,
+      "code": "DO",
+      "hex": "0x444F",
+      "name": "DO"
+    },
+    {
+      "index": 29,
+      "code": "DZ",
+      "hex": "0x445A",
+      "name": "DZ"
+    },
+    {
+      "index": 30,
+      "code": "EC",
+      "hex": "0x4543",
+      "name": "EC"
+    },
+    {
+      "index": 31,
+      "code": "EE",
+      "hex": "0x4545",
+      "name": "EE"
+    },
+    {
+      "index": 32,
+      "code": "ES",
+      "hex": "0x4553",
+      "name": "Spain"
+    },
+    {
+      "index": 33,
+      "code": "FI",
+      "hex": "0x4649",
+      "name": "FI"
+    },
+    {
+      "index": 34,
+      "code": "FK",
+      "hex": "0x464B",
+      "name": "FK"
+    },
+    {
+      "index": 35,
+      "code": "FM",
+      "hex": "0x464D",
+      "name": "FM"
+    },
+    {
+      "index": 36,
+      "code": "FO",
+      "hex": "0x464F",
+      "name": "FO"
+    },
+    {
+      "index": 37,
+      "code": "FR",
+      "hex": "0x4652",
+      "name": "France"
+    },
+    {
+      "index": 38,
+      "code": "GB",
+      "hex": "0x4742",
+      "name": "United Kingdom"
+    },
+    {
+      "index": 39,
+      "code": "GF",
+      "hex": "0x4746",
+      "name": "GF"
+    },
+    {
+      "index": 40,
+      "code": "GG",
+      "hex": "0x4747",
+      "name": "GG"
+    },
+    {
+      "index": 41,
+      "code": "GI",
+      "hex": "0x4749",
+      "name": "GI"
+    },
+    {
+      "index": 42,
+      "code": "GL",
+      "hex": "0x474C",
+      "name": "GL"
+    },
+    {
+      "index": 43,
+      "code": "GP",
+      "hex": "0x4750",
+      "name": "GP"
+    },
+    {
+      "index": 44,
+      "code": "GS",
+      "hex": "0x4753",
+      "name": "GS"
+    },
+    {
+      "index": 45,
+      "code": "GT",
+      "hex": "0x4754",
+      "name": "GT"
+    },
+    {
+      "index": 46,
+      "code": "GU",
+      "hex": "0x4755",
+      "name": "GU"
+    },
+    {
+      "index": 47,
+      "code": "HK",
+      "hex": "0x484B",
+      "name": "HK"
+    },
+    {
+      "index": 48,
+      "code": "HM",
+      "hex": "0x484D",
+      "name": "HM"
+    },
+    {
+      "index": 49,
+      "code": "HN",
+      "hex": "0x484E",
+      "name": "HN"
+    },
+    {
+      "index": 50,
+      "code": "HR",
+      "hex": "0x4852",
+      "name": "HR"
+    },
+    {
+      "index": 51,
+      "code": "HT",
+      "hex": "0x4854",
+      "name": "HT"
+    },
+    {
+      "index": 52,
+      "code": "HU",
+      "hex": "0x4855",
+      "name": "HU"
+    },
+    {
+      "index": 53,
+      "code": "ID",
+      "hex": "0x4944",
+      "name": "ID"
+    },
+    {
+      "index": 54,
+      "code": "IE",
+      "hex": "0x4945",
+      "name": "IE"
+    },
+    {
+      "index": 55,
+      "code": "IM",
+      "hex": "0x494D",
+      "name": "IM"
+    },
+    {
+      "index": 56,
+      "code": "IN",
+      "hex": "0x494E",
+      "name": "India"
+    },
+    {
+      "index": 57,
+      "code": "IO",
+      "hex": "0x494F",
+      "name": "IO"
+    },
+    {
+      "index": 58,
+      "code": "IS",
+      "hex": "0x4953",
+      "name": "IS"
+    },
+    {
+      "index": 59,
+      "code": "IT",
+      "hex": "0x4954",
+      "name": "Italy"
+    },
+    {
+      "index": 60,
+      "code": "JE",
+      "hex": "0x4A45",
+      "name": "JE"
+    },
+    {
+      "index": 61,
+      "code": "JP",
+      "hex": "0x4A50",
+      "name": "Japan"
+    },
+    {
+      "index": 62,
+      "code": "KE",
+      "hex": "0x4B45",
+      "name": "KE"
+    },
+    {
+      "index": 63,
+      "code": "KR",
+      "hex": "0x4B52",
+      "name": "KR"
+    },
+    {
+      "index": 64,
+      "code": "LI",
+      "hex": "0x4C49",
+      "name": "LI"
+    },
+    {
+      "index": 65,
+      "code": "LK",
+      "hex": "0x4C4B",
+      "name": "LK"
+    },
+    {
+      "index": 66,
+      "code": "LT",
+      "hex": "0x4C54",
+      "name": "LT"
+    },
+    {
+      "index": 67,
+      "code": "LU",
+      "hex": "0x4C55",
+      "name": "LU"
+    },
+    {
+      "index": 68,
+      "code": "LV",
+      "hex": "0x4C56",
+      "name": "LV"
+    },
+    {
+      "index": 69,
+      "code": "MA",
+      "hex": "0x4D41",
+      "name": "MA"
+    },
+    {
+      "index": 70,
+      "code": "MC",
+      "hex": "0x4D43",
+      "name": "MC"
+    },
+    {
+      "index": 71,
+      "code": "MD",
+      "hex": "0x4D44",
+      "name": "MD"
+    },
+    {
+      "index": 72,
+      "code": "MH",
+      "hex": "0x4D48",
+      "name": "MH"
+    },
+    {
+      "index": 73,
+      "code": "MK",
+      "hex": "0x4D4B",
+      "name": "MK"
+    },
+    {
+      "index": 74,
+      "code": "MO",
+      "hex": "0x4D4F",
+      "name": "MO"
+    },
+    {
+      "index": 75,
+      "code": "MP",
+      "hex": "0x4D50",
+      "name": "MP"
+    },
+    {
+      "index": 76,
+      "code": "MQ",
+      "hex": "0x4D51",
+      "name": "MQ"
+    },
+    {
+      "index": 77,
+      "code": "MT",
+      "hex": "0x4D54",
+      "name": "MT"
+    },
+    {
+      "index": 78,
+      "code": "MW",
+      "hex": "0x4D57",
+      "name": "MW"
+    },
+    {
+      "index": 79,
+      "code": "MX",
+      "hex": "0x4D58",
+      "name": "Mexico"
+    },
+    {
+      "index": 80,
+      "code": "MY",
+      "hex": "0x4D59",
+      "name": "MY"
+    },
+    {
+      "index": 81,
+      "code": "NC",
+      "hex": "0x4E43",
+      "name": "NC"
+    },
+    {
+      "index": 82,
+      "code": "NF",
+      "hex": "0x4E46",
+      "name": "NF"
+    },
+    {
+      "index": 83,
+      "code": "NL",
+      "hex": "0x4E4C",
+      "name": "Netherlands"
+    },
+    {
+      "index": 84,
+      "code": "NO",
+      "hex": "0x4E4F",
+      "name": "NO"
+    },
+    {
+      "index": 85,
+      "code": "NR",
+      "hex": "0x4E52",
+      "name": "NR"
+    },
+    {
+      "index": 86,
+      "code": "NU",
+      "hex": "0x4E55",
+      "name": "NU"
+    },
+    {
+      "index": 87,
+      "code": "NZ",
+      "hex": "0x4E5A",
+      "name": "NZ"
+    },
+    {
+      "index": 88,
+      "code": "PA",
+      "hex": "0x5041",
+      "name": "PA"
+    },
+    {
+      "index": 89,
+      "code": "PE",
+      "hex": "0x5045",
+      "name": "PE"
+    },
+    {
+      "index": 90,
+      "code": "PF",
+      "hex": "0x5046",
+      "name": "PF"
+    },
+    {
+      "index": 91,
+      "code": "PH",
+      "hex": "0x5048",
+      "name": "PH"
+    },
+    {
+      "index": 92,
+      "code": "PK",
+      "hex": "0x504B",
+      "name": "PK"
+    },
+    {
+      "index": 93,
+      "code": "PL",
+      "hex": "0x504C",
+      "name": "PL"
+    },
+    {
+      "index": 94,
+      "code": "PM",
+      "hex": "0x504D",
+      "name": "PM"
+    },
+    {
+      "index": 95,
+      "code": "PN",
+      "hex": "0x504E",
+      "name": "PN"
+    },
+    {
+      "index": 96,
+      "code": "PR",
+      "hex": "0x5052",
+      "name": "PR"
+    },
+    {
+      "index": 97,
+      "code": "PT",
+      "hex": "0x5054",
+      "name": "Portugal"
+    },
+    {
+      "index": 98,
+      "code": "PW",
+      "hex": "0x5057",
+      "name": "PW"
+    },
+    {
+      "index": 99,
+      "code": "RE",
+      "hex": "0x5245",
+      "name": "RE"
+    },
+    {
+      "index": 100,
+      "code": "RO",
+      "hex": "0x524F",
+      "name": "RO"
+    },
+    {
+      "index": 101,
+      "code": "RS",
+      "hex": "0x5253",
+      "name": "RS"
+    },
+    {
+      "index": 102,
+      "code": "RU",
+      "hex": "0x5255",
+      "name": "RU"
+    },
+    {
+      "index": 103,
+      "code": "SE",
+      "hex": "0x5345",
+      "name": "SE"
+    },
+    {
+      "index": 104,
+      "code": "SG",
+      "hex": "0x5347",
+      "name": "SG"
+    },
+    {
+      "index": 105,
+      "code": "SI",
+      "hex": "0x5349",
+      "name": "SI"
+    },
+    {
+      "index": 106,
+      "code": "SJ",
+      "hex": "0x534A",
+      "name": "SJ"
+    },
+    {
+      "index": 107,
+      "code": "SK",
+      "hex": "0x534B",
+      "name": "SK"
+    },
+    {
+      "index": 108,
+      "code": "SM",
+      "hex": "0x534D",
+      "name": "SM"
+    },
+    {
+      "index": 109,
+      "code": "TC",
+      "hex": "0x5443",
+      "name": "TC"
+    },
+    {
+      "index": 110,
+      "code": "TH",
+      "hex": "0x5448",
+      "name": "TH"
+    },
+    {
+      "index": 111,
+      "code": "TR",
+      "hex": "0x5452",
+      "name": "TR"
+    },
+    {
+      "index": 112,
+      "code": "UA",
+      "hex": "0x5541",
+      "name": "UA"
+    },
+    {
+      "index": 113,
+      "code": "US",
+      "hex": "0x5553",
+      "name": "United States"
+    },
+    {
+      "index": 114,
+      "code": "UY",
+      "hex": "0x5559",
+      "name": "UY"
+    },
+    {
+      "index": 115,
+      "code": "VA",
+      "hex": "0x5641",
+      "name": "VA"
+    },
+    {
+      "index": 116,
+      "code": "VI",
+      "hex": "0x5649",
+      "name": "VI"
+    },
+    {
+      "index": 117,
+      "code": "WF",
+      "hex": "0x5746",
+      "name": "WF"
+    },
+    {
+      "index": 118,
+      "code": "WS",
+      "hex": "0x5753",
+      "name": "WS"
+    },
+    {
+      "index": 119,
+      "code": "YT",
+      "hex": "0x5954",
+      "name": "YT"
+    },
+    {
+      "index": 120,
+      "code": "ZA",
+      "hex": "0x5A41",
+      "name": "ZA"
+    }
+  ]
+}

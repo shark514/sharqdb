@@ -1,0 +1,19 @@
+{
+  "name": "6 Cities (Variable-length strings)",
+  "description": "City names of varying length to test multi-byte quantum comparison. Demonstrates the challenge of comparing longer strings with limited qubits.",
+  "encoding": "ASCII (1 byte per character)",
+  "entries": [
+    {"index": 0, "code": "Paris",     "hex": "0x5061726973",             "bytes": 5,  "bits": 40},
+    {"index": 1, "code": "Laval",     "hex": "0x4C6176616C",             "bytes": 5,  "bits": 40},
+    {"index": 2, "code": "Bruxelles", "hex": "0x42727578656C6C6573",     "bytes": 9,  "bits": 72},
+    {"index": 3, "code": "Chicago",   "hex": "0x43686963616F67",         "bytes": 7,  "bits": 56},
+    {"index": 4, "code": "London",    "hex": "0x4C6F6E646F6E",           "bytes": 6,  "bits": 48},
+    {"index": 5, "code": "Montréal",  "hex": "0x4D6F6E7472C3A9616C",   "bytes": 9,  "bits": 72}
+  ],
+  "notes": {
+    "min_qubits_full": "72 qubits (longest entry: Bruxelles/Montréal at 9 bytes)",
+    "min_qubits_3char": "24 qubits (compare first 3 chars only: Par, Lav, Bru, Chi, Lon, Mon)",
+    "ionq_forte_36qubits": "Can compare ~4 characters per circuit (32 bits data + ancilla)",
+    "strategy": "With 36 qubits, compare first 3-4 chars to narrow down, then verify full match classically"
+  }
+}

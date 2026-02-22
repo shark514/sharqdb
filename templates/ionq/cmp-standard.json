@@ -1,0 +1,23 @@
+{
+  "_comment": "SharQDB CMP Standard Template — Toffoli cascade, full quantum comparison",
+  "_description": "Compares query vs data using CNOT+X+multi-controlled-NOT via Toffoli cascade. Ancilla qubit measures |1⟩ on match.",
+  "_qubits_formula": "2*n + 1 + max(0, n-2) where n = number of bits. For 1 byte: 2*8+1+6=23. For 2 bytes: 2*16+1+14=47.",
+  "_placeholders": {
+    "{{QUBITS}}": "Total qubit count",
+    "{{ENCODE_QUERY_GATES}}": "Array of X gates for query bit encoding on qubits [0..n-1]",
+    "{{ENCODE_DATA_GATES}}": "Array of X gates for data bit encoding on qubits [n..2n-1]",
+    "{{CNOT_GATES}}": "Array of CNOT gates: control=ref[i], target=data[i]",
+    "{{FLIP_GATES}}": "Array of X gates on data qubits [n..2n-1]",
+    "{{TOFFOLI_CASCADE}}": "Toffoli cascade gates for multi-controlled NOT → ancilla"
+  },
+
+  "gateset": "qis",
+  "qubits": "{{QUBITS}}",
+  "circuit": [
+    "{{ENCODE_QUERY_GATES}}",
+    "{{ENCODE_DATA_GATES}}",
+    "{{CNOT_GATES}}",
+    "{{FLIP_GATES}}",
+    "{{TOFFOLI_CASCADE}}"
+  ]
+}

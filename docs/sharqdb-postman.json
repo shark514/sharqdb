@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "SharQDB",
+    "description": "Quantum-accelerated database CMP circuits",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "baseUrl", "value": "http://localhost:8080"}
+  ],
+  "item": [
+    {
+      "name": "POST /search — standard (2 bytes)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": {"raw": "{{baseUrl}}/search", "host": ["{{baseUrl}}"], "path": ["search"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"CA\",\n  \"template\": \"standard\",\n  \"dataset\": [\"FR\", \"CA\", \"EN\", \"US\"]\n}"
+        }
+      }
+    },
+    {
+      "name": "POST /search — optimized (1 byte)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": {"raw": "{{baseUrl}}/search", "host": ["{{baseUrl}}"], "path": ["search"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"F\",\n  \"template\": \"optimized\",\n  \"dataset\": [\"F\", \"C\"]\n}"
+        }
+      }
+    },
+    {
+      "name": "POST /search — optimized32 (2 bytes)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": {"raw": "{{baseUrl}}/search", "host": ["{{baseUrl}}"], "path": ["search"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"CA\",\n  \"template\": \"optimized32\",\n  \"dataset\": [\"FR\", \"CA\", \"EN\", \"US\"]\n}"
+        }
+      }
+    },
+    {
+      "name": "GET /search — legacy",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/search?query=FR&dataset=4_countries",
+          "host": ["{{baseUrl}}"],
+          "path": ["search"],
+          "query": [
+            {"key": "query", "value": "FR"},
+            {"key": "dataset", "value": "4_countries"}
+          ]
+        }
+      }
+    }
+  ]
+}

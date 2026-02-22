@@ -1,0 +1,11 @@
+{
+  "name": "4 Country Codes (Basic POC)",
+  "description": "Minimal dataset for SharQDB proof-of-concept. 4 ISO 3166-1 alpha-2 country codes.",
+  "encoding": "ASCII (2 bytes per code, 16 bits)",
+  "entries": [
+    {"index": 0, "code": "FR", "hex": "0x4652", "name": "France"},
+    {"index": 1, "code": "CA", "hex": "0x4341", "name": "Canada"},
+    {"index": 2, "code": "EN", "hex": "0x454E", "name": "England (GB)"},
+    {"index": 3, "code": "US", "hex": "0x5553", "name": "United States"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "2-bit test (minimal circuit)",
+  "description": "2 entries with 2-bit values for minimal qubit circuit testing (5 qubits total).",
+  "encoding": "2 bits per entry",
+  "entries": [
+    {"index": 0, "code": "\u0001", "hex": "0x01", "name": "One"},
+    {"index": 1, "code": "\u0002", "hex": "0x02", "name": "Two"}
+  ]
+}

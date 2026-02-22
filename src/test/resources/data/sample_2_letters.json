@@ -1,0 +1,9 @@
+{
+  "name": "2 Letters (Single byte, simulator-friendly)",
+  "description": "Minimal dataset for Azure Quantum simulator testing. 1 byte per entry = 17 qubits (under 29 limit).",
+  "encoding": "ASCII (1 byte per code, 8 bits)",
+  "entries": [
+    {"index": 0, "code": "F", "hex": "0x46", "name": "F"},
+    {"index": 1, "code": "C", "hex": "0x43", "name": "C"}
+  ]
+}

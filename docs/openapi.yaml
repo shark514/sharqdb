@@ -1,0 +1,128 @@
+openapi: 3.0.3
+info:
+  title: SharQDB API
+  description: Quantum-accelerated database using real byte comparison (CMP) circuits
+  version: 0.2.0
+
+servers:
+  - url: http://localhost:8080
+    description: Local development
+  - url: http://localhost:8087
+    description: Azure Quantum testing
+
+paths:
+  /search:
+    post:
+      summary: Quantum search with inline dataset
+      description: |
+        Compares the query string against each value in the dataset using a quantum CMP circuit.
+        Supports multiple circuit templates (standard with Toffoli, optimized without).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SearchRequest'
+            examples:
+              optimized32:
+                summary: 2-byte comparison (country codes)
+                value:
+                  query: "CA"
+                  template: "optimized32"
+                  dataset: ["FR", "CA", "EN", "US"]
+              optimized:
+                summary: 1-byte comparison
+                value:
+                  query: "F"
+                  template: "optimized"
+                  dataset: ["F", "C"]
+              standard:
+                summary: Standard Toffoli cascade
+                value:
+                  query: "FR"
+                  template: "standard"
+                  dataset: ["FR", "CA"]
+      responses:
+        '200':
+          description: Search results
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SearchResult'
+        '400':
+          description: Invalid request
+
+    get:
+      summary: Legacy search (file-based dataset)
+      parameters:
+        - name: query
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: dataset
+          in: query
+          schema:
+            type: string
+            default: "4_countries"
+      responses:
+        '200':
+          description: Search results
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SearchResult'
+
+components:
+  schemas:
+    SearchRequest:
+      type: object
+      required: [query, dataset]
+      properties:
+        query:
+          type: string
+          description: Search string to compare against dataset
+        template:
+          type: string
+          enum: [standard, optimized, optimized32]
+          default: standard
+          description: Circuit template to use
+        dataset:
+          type: array
+          items:
+            type: string
+          description: Inline dataset values to search against
+
+    SearchResult:
+      type: object
+      properties:
+        query:
+          type: string
+        template:
+          type: string
+        qubitsPerCircuit:
+          type: integer
+        totalRows:
+          type: integer
+        circuitsExecuted:
+          type: integer
+        matches:
+          type: array
+          items:
+            $ref: '#/components/schemas/Match'
+        executionTimeMs:
+          type: integer
+          format: int64
+        executor:
+          type: string
+
+    Match:
+      type: object
+      properties:
+        index:
+          type: integer
+        value:
+          type: string
+        confidence:
+          type: number
+          format: double

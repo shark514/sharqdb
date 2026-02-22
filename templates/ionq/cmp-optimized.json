@@ -1,0 +1,21 @@
+{
+  "_comment": "SharQDB CMP Optimized Template — No Toffoli, classical post-processing, 1 byte (8 bits)",
+  "_description": "Compares query vs data using CNOT+X only. Each data qubit is measured independently. Classical AND determines match. Requires only 2*n qubits (no ancilla, no scratch).",
+  "_qubits_formula": "2*n where n = number of bits. For 1 byte: 2*8=16.",
+  "_placeholders": {
+    "{{QUBITS}}": "Total qubit count (2 * number_of_bits)",
+    "{{ENCODE_QUERY_GATES}}": "Array of X gates for query bit encoding on qubits [0..n-1]",
+    "{{ENCODE_DATA_GATES}}": "Array of X gates for data bit encoding on qubits [n..2n-1]",
+    "{{CNOT_GATES}}": "Array of CNOT gates: control=ref[i], target=data[i]",
+    "{{FLIP_GATES}}": "Array of X gates on data qubits [n..2n-1]"
+  },
+
+  "gateset": "qis",
+  "qubits": "{{QUBITS}}",
+  "circuit": [
+    "{{ENCODE_QUERY_GATES}}",
+    "{{ENCODE_DATA_GATES}}",
+    "{{CNOT_GATES}}",
+    "{{FLIP_GATES}}"
+  ]
+}
